@@ -25,4 +25,17 @@ Advanced Options is visible the next time WebToEpub opens.
 If a website has a specific style but no specific parser it can be selected here.
 The options are: Wordpress, Baka-Tsuki Full Text Page, Baka-Tsuki Series Page, Blogspot, Default, WLPublishing, Wikipedia
 e.g. picture...
+### Reset
+not sure
+### Don't popup 'SaveAs' dialog when save Epub
+If checked prevents save as dialog
+### Write error messages to file
+If checked writes error messages to file
+### Create EPUB 3
+Create an EPUB in the EPUB 3 format
+### Use full titel as file name
+If checked filename is full titel with "_" as " ".
+### Overwrite existing EPUB file with same name
+If checked overwrites file with same name
+### Add Information page to Epub
 
