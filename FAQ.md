@@ -1,5 +1,3 @@
-# FAQ
-
 # How to select a sub-range of URLs to include in an EPUB?
 
 1. Make sure all the URLs you want in the EPUB are selected. (Easiest way to do this is click on the “Select All” button, which will select ALL URLs.)
