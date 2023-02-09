@@ -25,7 +25,7 @@ Here you can edit the style in which your EPUB gets created with css.
 
 ## Reset stylesheet to default
 
-Resets the changes done to [Stylesheet](## Stylesheet).
+Resets the changes done to [Stylesheet](##Stylesheet).
 
 ## Skip Images
 
