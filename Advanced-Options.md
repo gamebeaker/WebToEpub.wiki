@@ -9,7 +9,7 @@ If Checked no Additional Metadata e.g. Tags and Description get added to your Ep
 
 ## auto search metadata on novelupdates or wlnupdates (long loading time)
 
-If Checked WebToEpub tries to find Additional Metadata e.g. Tags and Description for the novel on novelupdates.com and wlnupdates.com. You have to close the WebToEpub tab and reopen it to take effect.
+If Checked WebToEpub tries to find Additional Metadata e.g. Tags and Description for the novel on novelupdates.com and wlnupdates.com. You have to close the WebToEpub tab and open it again for it to take effect.
 
 ## less tags
 
@@ -71,7 +71,7 @@ If checked filename is full titel with "_" as " ".
 
 ## Overwrite existing EPUB file with same name
 
-If checked overwrites file with same name
+If checked overwrites file with same name.
 
 ## Add Information page to Epub
 
@@ -79,26 +79,48 @@ The first Chapter of the EPUB is the Information Chapter which includes multiple
 
 ## Add Page with Chapters to Chapters List
 
-Add a Chapter with links to all other Chapter
+Add a Chapter with links to all other Chapter. You have to close the WebToEpub tab and open it again for it to take effect.
 
 ## Automatic parser select includes Baka-Tsuki Series Page Parser
 
-idk
+not sure
 
 ## Max web pages to fetch simultaneously
 
+Limits the simultaniously requested Web pages.
+
 ## Skip chapters that return HTTP 404 error
+
+If a Chapter returns HTTP 404 it is skiped. [More information about HTTP 404.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
 
 ## Max chapters per EPUB
 
+Limits the Chapter Count from the EPUB.
+
 ## Manual Throttle|Delay per chapter
+
+Example if "3 Secs/Chapter" is selected WebToEpub requests the next "Chapter" 3 seconds after it downloaded the previous. Chapter is in this context the number which is selected on the option [Max web pages to fetch simultaneously](## Max web pages to fetch simultaneously).
+
+Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](## Manual Throttle|Delay per chapter) and [Max web pages to fetch simultaneously](## Max web pages to fetch simultaneously).
 
 ## Include in Reading List
 
+If checked the progress of a story is saved.
+
+Example: A Story contains 10 Chapter and is downloaded. A week later the Story contains 20 Chapter if you klick on WebToEpub and [Include in Reading List](## Include in Reading List) was checked only the 10 new Chapter are checked and get downloaded.
+
 ## View Reading List
+
+Shows which URLs have [Include in Reading List](## Include in Reading List) active. With "Remove" the progress for the specific link can be deletet and [Include in Reading List](## Include in Reading List) gets deactivated for this URL.
 
 ## Developer Stuff
 
+Developer Stuff.
+
 ## Write Options to file
 
+Saves the configured Options to a json file.
+
 ## Read Options from file
+
+Loads the Otions file wich got created with [Write Options to file](## Write Options to file).
