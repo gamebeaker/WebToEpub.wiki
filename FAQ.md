@@ -1,3 +1,5 @@
+# FAQ
+
 # How to select a sub-range of URLs to include in an EPUB?
 
 1. Make sure all the URLs you want in the EPUB are selected. (Easiest way to do this is click on the “Select All” button, which will select ALL URLs.)
@@ -11,7 +13,7 @@
 Sometimes WebToEpub is unable to figure out which content on a web page should be packed into the EPUB. When this happens, WebToEpub asks you to tell it which element on the web page has the content to pack. You use the default parser page to tell WebToEpub how to find the content by telling WebToEpub the Cascading Style Sheet Selector (CSS Selector) for the element containing the wanted content. (If you’re not familiar with CSS Selectors, they’re a shorthand notation for specifying elements on a HTML page. Please see https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors for an excellent description of CSS selectors.)
 
 As seen in this screenshot, 
-![image](./pics/DefaultParserScreenshot.png)
+![DefaultParserScreenshot](https://user-images.githubusercontent.com/9269847/217930444-44888379-8ac5-4558-9c88-6113ed9d2a49.png)
 the The Default Parser has 5 text inputs and 3 buttons. In order, the inputs for the control are:
 
 1. "Hostname" This is the hostname portion of the web site URL. It's automatically filled in, so just ignore it.
@@ -31,7 +33,7 @@ Let’s assume you want to convert “The Iron Teeth” into an EPUB. Looking at
 2. The next step is to discover the HTML element that contains the content to put into each chapter of the EPUB. To do this
 >1. Open a chapter of the story (e.g. http://www.ironteethserial.com/dark-fantasy-story/story-interlude/prologue/) in your web browser of choice.
 >2. Open the browser's DOM Inspector. E.g. On Firefox use CTRL+Shift+C, on Chrome open "Developer Tools" and select the "Elements" tab. Or press the F12 key. On Chrome, this looks like
-![image](./pics/FindingContent.png)
+![FindingContent](https://user-images.githubusercontent.com/9269847/217930534-01dcb427-a58b-4368-b90b-5cce54120e7e.png)
 >3. Find the HTML element that encloses the entire text your want in the EPUB. The simplest way to do this is
 >>1. on the chapter page (NOT the DOM inspector) move the mouse to the first word of the chapter's text,
 >>2. Click the right mouse button, then select "Inspect" from the drop down menu that appears
