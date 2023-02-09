@@ -1,6 +1,3 @@
-
-# Advanced Options
-
 ## Additional Metadata URL
 
 WebToEpub can load Metadata e.g. Tags and Description from novelupdates.com or wlnupdates.com.
