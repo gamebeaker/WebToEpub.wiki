@@ -23,4 +23,4 @@ Welcome to the WebToEpub wiki!
 
 See: https://dteviot.github.io/Projects/webToEpub_DefaultParser.html
 
-[FAQ#how-to-convert-a-new-site-using-the-default-parser](FAQ)
+[FAQ#how-to-convert-a-new-site-using-the-default-parser](FAQ#how-to-convert-a-new-site-using-the-default-parser)
