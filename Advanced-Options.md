@@ -99,19 +99,19 @@ Limits the Chapter Count from the EPUB.
 
 ## Manual Throttle|Delay per chapter
 
-Example if "3 Secs/Chapter" is selected WebToEpub requests the next "Chapter" 3 seconds after it downloaded the previous. Chapter is in this context the number which is selected on the option [Max web pages to fetch simultaneously](## Max web pages to fetch simultaneously).
+Example if "3 Secs/Chapter" is selected WebToEpub requests the next "Chapter" 3 seconds after it downloaded the previous. Chapter is in this context the number which is selected on the option [Max web pages to fetch simultaneously](#Max web pages to fetch simultaneously).
 
-Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](## Manual Throttle|Delay per chapter) and [Max web pages to fetch simultaneously](## Max web pages to fetch simultaneously).
+Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](#Manual Throttle|Delay per chapter) and [Max web pages to fetch simultaneously](#Max web pages to fetch simultaneously).
 
 ## Include in Reading List
 
 If checked the progress of a story is saved.
 
-Example: A Story contains 10 Chapter and is downloaded. A week later the Story contains 20 Chapter if you klick on WebToEpub and [Include in Reading List](## Include in Reading List) was checked only the 10 new Chapter are checked and get downloaded.
+Example: A Story contains 10 Chapter and is downloaded. A week later the Story contains 20 Chapter if you klick on WebToEpub and [Include in Reading List](#Include in Reading List) was checked only the 10 new Chapter are checked and get downloaded.
 
 ## View Reading List
 
-Shows which URLs have [Include in Reading List](## Include in Reading List) active. With "Remove" the progress for the specific link can be deletet and [Include in Reading List](## Include in Reading List) gets deactivated for this URL.
+Shows which URLs have [Include in Reading List](#Include in Reading List) active. With "Remove" the progress for the specific link can be deletet and [Include in Reading List](#Include in Reading List) gets deactivated for this URL.
 
 ## Developer Stuff
 
@@ -123,4 +123,4 @@ Saves the configured Options to a json file.
 
 ## Read Options from file
 
-Loads the Otions file wich got created with [Write Options to file](## Write Options to file).
+Loads the Otions file wich got created with [Write Options to file](#Write Options to file).
