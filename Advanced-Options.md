@@ -1,3 +1,6 @@
+
+# Advanced Options
+
 ## Additional Metadata URL
 
 WebToEpub can load Metadata e.g. Tags and Description from novelupdates.com or wlnupdates.com.
@@ -88,6 +91,8 @@ not sure
 ## Max web pages to fetch simultaneously
 
 Limits the simultaniously requested Web pages.
+
+Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](#Manual-ThrottleDelay-per-chapter) and [Max web pages to fetch simultaneously](#Max-web-pages-to-fetch-simultaneously).
 
 ## Skip chapters that return HTTP 404 error
 
